@@ -99,7 +99,7 @@ Make sure to load this script tag in your application, required for `A-frame` to
 
 | Method | Description | Default |
 | --- | --- | :--: |
-| <b>linkLabel</b>([<i>str</i> or <i>fn</i>]) | Link object accessor function or attribute for name (shown in label). | `name` |                                                     | name          |
+| <b>linkLabel</b>([<i>str</i> or <i>fn</i>]) | Link object accessor function or attribute for name (shown in label). | `name` |                                                     
 | <b>linkDesc</b>([<i>str</i> or <i>fn</i>]) | Link object accessor function or attribute for description (shown under label). | `desc` |
 | <b>linkVisibility</b>([<i>boolean</i>, <i>str</i> or <i>fn</i>]) | Link object accessor function, attribute or a boolean constant for whether to display the link line. A value of `false` maintains the link force without rendering it. | `true` |
 | <b>linkColor</b>([<i>str</i> or <i>fn</i>]) | Link object accessor function or attribute for line color. | `color` |
@@ -134,6 +134,13 @@ Make sure to load this script tag in your application, required for `A-frame` to
 | <b>onLinkHover</b>([<i>fn</i>]) | Callback function for link hover events. The link object (or `null` if there's no link directly under the pointer line of sight) is included as the first argument, and the previous link object (or `null`) as second argument. | - |
 | <b>onNodeClick</b>([<i>fn</i>]) | Callback function for node click events. The node object is included as sole argument. | - |
 | <b>onLinkClick</b>([<i>fn</i>]) | Callback function for link click events. The link object is included as sole argument. | - |
+
+### Render control
+
+| Method | Description | Default |
+| --- | --- | :--: |
+| <b>optimizeNodeRendering</b>([<i>boolean</i>, <i>str</i> or <i>fn</i>]) | Node accessor function, attribute or boolean to opt default nodes into `InstancedMesh` bundling to improve rendering performance. | `false` |
+| <b>optimizeLinkRendering</b>([<i>boolean</i>, <i>str</i> or <i>fn</i>]) | Link accessor function, attribute or boolean to opt default links and directional arrows/particles into shared draw calls to improve rendering performance. | `false` |
 
 ### Force engine configuration
 

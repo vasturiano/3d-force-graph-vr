@@ -64,6 +64,8 @@ export default Kapsule({
     linkDirectionalParticleColor: {},
     linkDirectionalParticleResolution: { default: 4 }, // how many slice segments in the particle sphere's circumference
     linkDirectionalParticleThreeObject: {},
+    optimizeNodeRendering: { default: false },
+    optimizeLinkRendering: { default: false },
     forceEngine: { default: 'd3' }, // d3 or ngraph
     d3AlphaMin: { default: 0 },
     d3AlphaDecay: { default: 0.0228 },
@@ -258,6 +260,8 @@ export default Kapsule({
       'linkDirectionalParticleColor',
       'linkDirectionalParticleResolution',
       'linkDirectionalParticleThreeObject',
+      'optimizeNodeRendering',
+      'optimizeLinkRendering',
       'forceEngine',
       'd3AlphaMin',
       'd3AlphaDecay',
